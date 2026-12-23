@@ -1,0 +1,1 @@
+{"name": "Pixel Podcast Studio", "short_name": "Pixel Studio", "start_url": "./", "display": "standalone", "background_color": "#111b17", "theme_color": "#16251e", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]}
